@@ -1,5 +1,5 @@
 # Optical-alchemy
-A portable phase contrast light microscope with adjustable stereo lighting, multiple objective lenses, an electronically moving stage, a rechargeable battery via USB-C and more than 2000x max magnification.
+A portable phase contrast light microscope with adjustable stereo lighting, multiple objective lenses, an electronically moving stage, a rechargeable battery via USB-C and more than 3000x max magnification.
 The optics of this microscope and many of the electronic, body of this microscope was made with junk electronics, old phones and anything I could find that could be made into something for the microscope; junk like this is available in every household and anyone can make their own version of this.
 The lenses including the eyepiece and objectives were extracted from old cameras and old phone cameras. The field diaphragm for the bottom light was also made from an old camera lens, the LEDs for light were from old torches and much more was salvaged from supposed junk.
 
@@ -29,3 +29,11 @@ Epidermis type B:
 <img width="1200" height="1600" alt="WhatsApp Image 2026-08-13 at 13 42 11 (3)" src="https://github.com/user-attachments/assets/7fdf7ac4-abb8-4c71-9cdc-18e6c510b1d0" />
 <img width="1200" height="1600" alt="WhatsApp Image 2026-08-13 at 13 42 11 (4)" src="https://github.com/user-attachments/assets/94b7a9e6-a637-41a3-984a-93aa0a6a8294" />
 <img width="1493" height="1530" alt="WhatsApp Image 2026-08-13 at 13 42 11 (5)" src="https://github.com/user-attachments/assets/59921f43-440f-40b5-b06a-516bddc43cd1" />
+
+Maximum magnification:
+[Images become really blurry due to limit of light microscopy]
+
+<img width="1200" height="1600" alt="WhatsApp Image 2026-11-28 at 9 43 29 PM" src="https://github.com/user-attachments/assets/55becfc3-8460-4d4a-8057-8afbdedd09a0" />
+<img width="1420" height="1424" alt="WhatsApp Image 2026-11-28 at 9 43 29 PM (1)" src="https://github.com/user-attachments/assets/68cd66b9-7add-4892-baaf-76052afa8406" />
+
+
